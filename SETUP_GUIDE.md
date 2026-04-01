@@ -61,7 +61,7 @@ Here is the step-by-step plan using only **free plans**.
 
 ## 5. How to give me access:
 
-Once you have gathered the keys, create a new file named `.env` in the root of the project directory (`c:\Users\JASWINPRATHAP N\Downloads\SreeSakthi_ITCT\.env`) and paste this template inside it:
+Once you have gathered the keys, create a new file named `.env` in the root of the project directory and paste this template inside it:
 
 ```env
 # GitHub Configuration

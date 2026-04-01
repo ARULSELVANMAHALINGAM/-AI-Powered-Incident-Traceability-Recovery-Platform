@@ -1,0 +1,32 @@
+ENTERPRISE ML ROOT CAUSE MODEL - TRAINING REPORT
+============================================================
+
+Dataset: C:\Users\YOUR_USERNAME\Downloads\SreeSakthi_ITCT\incident_commit_dataset_500_rows.csv
+Total Rows: 1000
+Train/Test Split: 80/20
+Model: RandomForestClassifier (n_estimators=100)
+
+Accuracy: 0.7550 (75.5%)
+
+Classification Report:
+                precision    recall  f1-score   support
+
+Not Root Cause       0.93      0.73      0.82       150
+    Root Cause       0.51      0.84      0.63        50
+
+      accuracy                           0.76       200
+     macro avg       0.72      0.78      0.72       200
+  weighted avg       0.83      0.76      0.77       200
+
+
+Feature Importance:
+  commit_file_overlap: 0.6139
+  commit_recency_score: 0.0697
+  time_between_commit_and_incident_hr: 0.0696
+  users_affected: 0.0606
+  commit_complexity: 0.0546
+  lines_changed: 0.0501
+  service_encoded: 0.0346
+  error_type_encoded: 0.0279
+  severity_encoded: 0.0192
+  service_match: 0.0000
