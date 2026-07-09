@@ -263,7 +263,7 @@ function App() {
               </div>
               <div>
                  <h2 className="text-2xl font-black text-white tracking-widest uppercase mb-2">Analyzing Incident</h2>
-                 <p className="text-indigo-400 font-mono text-xs animate-pulse">Running SUMMA Hybrid ML Engine...</p>
+                 <p className="text-indigo-400 font-mono text-xs animate-pulse">Running ITRP Hybrid ML Engine...</p>
                  <div className="mt-6 w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
                     <div className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-full animate-progress-fast"></div>
                  </div>
@@ -294,7 +294,7 @@ function App() {
       <div className="flex justify-between items-center mb-10 pt-4 z-10 relative max-w-7xl mx-auto w-full">
         <div>
           <h1 className="text-5xl font-extrabold tracking-tight text-white mb-2 font-outfit">
-            SUMMA <span className="text-blue-500">AI</span>
+            Incident <span className="text-blue-500">Traceability</span>
           </h1>
           <p className="text-blue-200/60 font-medium">Enterprise Incident Correlation & ML Blame Probability Engine</p>
         </div>

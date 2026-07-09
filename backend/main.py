@@ -67,7 +67,7 @@ async def preflight_handler():
 def health_check():
     return {
         "status": "online",
-        "engine": "SUMMA AI ML",
+        "engine": "ITRP ML Engine",
         "connectivity": "Industry-Standard CORS Enabled",
         "last_incident": latest_incident_global.get("incident_id") if latest_incident_global else "None"
     }
@@ -144,7 +144,7 @@ async def parse_log(input: LogInput):
 async def trigger_payment_crash(data: dict):
     """
     The BRIDGE: Receives the crash from the Storefront and 
-    immediately signals the SUMMA platform.
+    immediately signals the ITRP platform.
     """
     # 1. Capture the crash as an incoming log with a UNIQUE timestamp
     # This ensures the platform sees it as a NEW event every time
@@ -174,12 +174,12 @@ def get_latest_incident(response: Response):
     # Increased TTL to 300s to ensure reliable demo delivery
     if incident_arrival_time and (time.time() - incident_arrival_time > 300):
         if latest_incident_global:
-            print(f"[SUMMA] Expiring stale incident: {latest_incident_global.get('incident_id')}")
+            print(f"[ITRP] Expiring stale incident: {latest_incident_global.get('incident_id')}")
         latest_incident_global = None
         incident_arrival_time = None
     
     if latest_incident_global:
-        print(f"[SUMMA] Serving active incident to dashboard: {latest_incident_global.get('incident_id')}")
+        print(f"[ITRP] Serving active incident to dashboard: {latest_incident_global.get('incident_id')}")
 
     return {"incident": latest_incident_global}
 
